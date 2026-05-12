@@ -1,0 +1,3 @@
+cd C:\Users\rawes\Documents\vin-key-fob-monetized
+git remote add origin https://github.com/cetabocontact-code/vin-key-fob-agent.git
+git push -u origin master
